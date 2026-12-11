@@ -87,7 +87,7 @@ DATABASES = {
 }
 
 ALLOWED_HOSTS = [
-    ".vercel.app",'eventgrid2.onrender.com',
+    'eventgrid2.onrender.com',
     "localhost",
     "127.0.0.1",
 ]
