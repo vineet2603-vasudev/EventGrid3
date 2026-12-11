@@ -87,12 +87,12 @@ DATABASES = {
 }
 
 ALLOWED_HOSTS = [
-    'eventgrid2.onrender.com',
-    "localhost",
-    "127.0.0.1",
+    'localhost',
+    '127.0.0.1',
+    '.onrender.com',
 ]
 CSRF_TRUSTED_ORIGINS = [
-    'https://eventgrid2.onrender.com',
+    'https://*.onrender.com',
 ]
 
 # Password validation
