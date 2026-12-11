@@ -1,6 +1,8 @@
 # EventGrid - Event Management and Volunteer Coordination System
 # Core Framework
 Django>=5.2,<6.0
+gunicorn
+whitenoise
 
 # Supporting Dependencies
 asgiref>=3.8.1
