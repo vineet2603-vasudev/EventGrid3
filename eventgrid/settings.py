@@ -87,11 +87,13 @@ DATABASES = {
 }
 
 ALLOWED_HOSTS = [
-    ".vercel.app",
+    ".vercel.app",'eventgrid2.onrender.com',
     "localhost",
     "127.0.0.1",
 ]
-
+CSRF_TRUSTED_ORIGINS = [
+    'https://eventgrid2.onrender.com',
+]
 
 # Password validation
 # https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
